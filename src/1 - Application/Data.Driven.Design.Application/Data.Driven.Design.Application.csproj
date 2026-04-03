@@ -16,7 +16,7 @@
     <Folder Include="Validations\Custumer\" />
   </ItemGroup>
   <ItemGroup>
-    <PackageReference Include="AutoMapper" Version="9.0.0" />
+    <PackageReference Include="AutoMapper" Version="15.1.1" />
     <PackageReference Include="FluentValidation" Version="8.6.2" />
   </ItemGroup>
 </Project>
